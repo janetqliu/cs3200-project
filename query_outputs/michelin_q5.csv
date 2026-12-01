@@ -1,0 +1,16 @@
+service_name,near_michelin_cases,near_michelin_pct,citywide_pct,on_time_near,on_time_citywide
+"Litter & Debris",874,25.00,13.47,0.887,0.872
+"Trash Placed Out Early",338,9.67,3.98,0.905,0.914
+"Street Light Outage",245,7.01,5.74,0.318,0.460
+"Sidewalk Repair",161,4.61,3.61,0.199,0.176
+"Overflowing Trash",147,4.20,2.71,0.796,0.860
+"Improper Trash Storage",146,4.18,4.52,0.897,0.929
+"Illegal Dumping or Disposal",143,4.09,4.03,0.804,0.892
+"Needle Pickup",122,3.49,1.80,0.959,0.962
+"Dead Animal General",103,2.95,4.25,0.922,0.948
+Pothole,97,2.77,3.02,0.258,0.301
+"Illegal Graffiti",96,2.75,1.59,0.292,0.376
+"Domestic Animal Issue",94,2.69,6.01,0.798,0.787
+"Illegal Parking",90,2.57,4.29,0.900,0.896
+"Illegally Blocked Sidewalk",84,2.40,2.40,0.774,0.837
+"Wild Animal Issue",77,2.20,3.93,0.844,0.889

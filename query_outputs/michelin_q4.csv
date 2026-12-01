@@ -1,0 +1,9 @@
+grp,severity_label,resolved_violations,avg_days_to_resolve,share_within_30_days
+Michelin,Unknown,3,0.0,1.000
+Other,Unknown,1684,0.6,0.999
+Michelin,Minor,215,1.3,0.981
+Other,Minor,155259,1.4,0.997
+Michelin,Major,85,0.4,1.000
+Other,Major,35100,1.1,0.998
+Michelin,Critical,45,0.7,1.000
+Other,Critical,37078,1.5,0.997

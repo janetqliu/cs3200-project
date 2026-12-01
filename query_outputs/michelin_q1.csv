@@ -1,0 +1,7 @@
+zip_code,grp,establishments,inspections,fail_rate,violations_per_inspection,avg_worst_severity
+02115,Michelin,2,64,0.328,2.63,1.59
+02115,Other,304,7927,0.369,4.03,1.67
+02118,Michelin,1,74,0.473,5.46,1.85
+02118,Other,276,5530,0.367,4.23,1.62
+02127,Michelin,4,60,0.367,3.07,1.62
+02127,Other,199,3933,0.348,3.87,1.51

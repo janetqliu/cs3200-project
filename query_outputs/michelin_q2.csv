@@ -1,0 +1,16 @@
+violation_code,description,severity_label,michelin_count,michelin_pct,citywide_pct,over_representation
+37-6-501.11-.12,"Improper Maintenance of Walls/Ceilings",Minor,26,3.44,4.73,0.73
+36-6-501.11-.12,"Improper Maintenance of Floors",Minor,24,3.17,4.00,0.79
+32-6-301.11-02.11,"Hand Cleaner Drying Tissue Signage",Minor,23,3.04,2.76,1.10
+17-4-204.112/.115,"Equipment Thermometers",Minor,22,2.91,1.83,1.59
+17-4-302.14,"Test Kit Provided",Minor,20,2.65,1.22,2.17
+590.006/6-501.14-C,"Cleaning Ventilation Systems Nuisance and Discharge Prohibition (C)",Minor,20,2.65,0.68,3.89
+590.006/6-501.111-PF,"Controlling Pests (Pf)",Major,20,2.65,1.13,2.34
+08-3-305-307.11,"Food Protection",Minor,18,2.38,3.58,0.67
+16-4-501.11/.15,"Dishwashng Facilities",Minor,16,2.12,0.91,2.33
+22-4-601/602.11,"Food Contact Surfaces Clean",Major,16,2.12,2.02,1.05
+13-2-304/402.11,"Clean Cloths Hair Restraint",Minor,16,2.12,0.62,3.41
+590.004/4-601.11-PF,"(A) Equipment Food-Contact Surfaces Nonfood-Contact Surfaces and Utensils (Pf)",Major,16,2.12,0.90,2.35
+15-4-202.16,"Non-Food Contact Surfaces",Minor,16,2.12,4.16,0.51
+14-4-202.11,"Food Contact Surfaces Design",Minor,16,2.12,1.94,1.09
+23-4-602.13,"Non-Food Contact Surfaces Clean",Minor,15,1.98,5.20,0.38
