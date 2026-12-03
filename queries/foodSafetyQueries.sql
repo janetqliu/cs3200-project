@@ -38,8 +38,6 @@ group by loc.neighborhood, yr
 order by loc.neighborhood, yr;
 
 
-
-
 -- Q2a. Top 20 most-cited violation types
 select vt.violation_code,
        vt.description,
@@ -53,66 +51,33 @@ LIMIT 20;
 
 -- Q2b. Critical violations ranked by lift: fail rate when cited
 -- compared with the overall baseline fail rate
-with insp as (
-  select i.inspection_id, (rl.outcome = 'fail') as failed
-  from inspections i
-  join inspection_results ir on ir.result_code  = i.result_code
-  join result_labels rl on rl.result_label = ir.result_label
-  where rl.outcome in ('pass','fail')
-),
-baseline as (select AVG(failed) as base_fail from insp),
-crit as (
-  select distinct iv.inspection_id, iv.violation_code
-  from inspection_violations iv
-  join violation_types vt on vt.violation_code = iv.violation_code
-  where vt.severity_level = (select severity_level from severity_levels
-                             order by severity_rank DESC LIMIT 1)
-    and iv.violation_status = 'Fail'
-)
-select c.violation_code,
-       vt.description,
-       count(*) as inspections_cited,
-       round(100*AVG(insp.failed),1) as fail_pct_when_cited,
-       round(100*b.base_fail,1) as baseline_fail_pct,
-       round(AVG(insp.failed)/b.base_fail,2) as lift
-from crit c join insp on insp.inspection_id = c.inspection_id
-join violation_types vt on vt.violation_code  = c.violation_code
-CROSS join baseline b
-group by c.violation_code, vt.description, b.base_fail
-HAVinG count(*) >= 200
-order by lift DESC;
-
--- Q2c. Failed inspections where this was the only critical item failed
-with insp as (
-  select i.inspection_id, (rl.outcome = 'fail') as failed
-  from inspections i
-  join inspection_results ir on ir.result_code  = i.result_code
-  join result_labels rl      on rl.result_label = ir.result_label
-  where rl.outcome in ('pass','fail')
-),
-crit as (
-  select distinct iv.inspection_id, iv.violation_code
-  from inspection_violations iv
-  join violation_types vt on vt.violation_code = iv.violation_code
-  where vt.severity_level = (select severity_level from severity_levels
-                             order by severity_rank DESC LIMIT 1)
-    and iv.violation_status = 'Fail'
-),
-sole as (
-  select inspection_id, Min(violation_code) as violation_code
-  from crit
-  group by inspection_id
-  HAVinG count(*) = 1
-)
 select s.violation_code,
        vt.description,
-       count(*) as fails_where_only_critical
-from sole s
-join insp on insp.inspection_id = s.inspection_id
-join violation_types vt on vt.violation_code  = s.violation_code
-where insp.failed = 1
+       count(*) as inspections_where_only_critical,
+       sum(rl.outcome = 'fail') as fails,
+       round(100 * avg(rl.outcome = 'fail'), 1) as fail_pct
+from (
+    -- inspections with exactly one critical item marked Fail
+    select c.inspection_id, min(c.violation_code) as violation_code
+    from (
+        select distinct iv.inspection_id, iv.violation_code
+        from inspection_violations iv
+        join violation_types vt on vt.violation_code = iv.violation_code
+        join severity_levels sl on sl.severity_level = vt.severity_level
+        where sl.severity_rank = (select max(severity_rank) from severity_levels)
+          and iv.violation_status = 'Fail'
+    ) as c
+    group by c.inspection_id
+    having count(*) = 1
+) as s
+join inspections i on i.inspection_id = s.inspection_id
+join inspection_results ir on ir.result_code = i.result_code
+join result_labels rl on rl.result_label = ir.result_label
+join violation_types vt on vt.violation_code = s.violation_code
+where rl.outcome in ('pass', 'fail')
 group by s.violation_code, vt.description
-order by fails_where_only_critical desc
+having count(*) >= 100
+order by fail_pct desc
 limit 20;
 
 -- Q3a. overall comparison
