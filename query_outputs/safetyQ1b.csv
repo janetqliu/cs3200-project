@@ -1,0 +1,375 @@
+neighborhood,yr,inspections,fail_pct
+Allston,NULL,20,35.0
+Allston,2007,268,53.4
+Allston,2008,177,56.5
+Allston,2009,162,53.1
+Allston,2010,130,32.3
+Allston,2011,124,19.4
+Allston,2012,261,48.3
+Allston,2013,273,48.0
+Allston,2014,248,44.8
+Allston,2015,332,47.3
+Allston,2016,350,48.9
+Allston,2017,320,45.0
+Allston,2018,345,46.7
+Allston,2019,350,45.4
+Allston,2020,375,42.7
+Allston,2021,422,52.6
+Allston,2022,473,48.2
+Allston,2023,377,47.2
+Allston,2024,383,51.7
+Allston,2025,429,48.3
+Allston,2026,404,45.8
+"Back Bay",NULL,1,0.0
+"Back Bay",2012,2,0.0
+"Back Bay",2015,1,0.0
+"Back Bay",2016,1,100.0
+"Back Bay",2019,1,0.0
+"Back Bay",2021,1,0.0
+"Back Bay",2022,1,0.0
+"Back Bay",2023,1,0.0
+"Back Bay",2024,1,0.0
+"Back Bay",2025,1,0.0
+Boston,NULL,570,32.8
+Boston,2006,5,60.0
+Boston,2007,1813,51.4
+Boston,2008,3778,48.6
+Boston,2009,3790,41.5
+Boston,2010,4314,42.7
+Boston,2011,4233,39.1
+Boston,2012,4102,42.7
+Boston,2013,3476,41.8
+Boston,2014,3724,45.2
+Boston,2015,4024,43.7
+Boston,2016,4516,45.6
+Boston,2017,4232,40.1
+Boston,2018,4547,43.2
+Boston,2019,4434,41.1
+Boston,2020,2574,37.6
+Boston,2021,3857,40.8
+Boston,2022,4938,43.0
+Boston,2023,4531,38.8
+Boston,2024,4784,43.6
+Boston,2025,5172,42.1
+Boston,2026,5052,48.5
+Brighton,NULL,24,37.5
+Brighton,2006,1,100.0
+Brighton,2007,209,48.3
+Brighton,2008,155,51.6
+Brighton,2009,133,50.4
+Brighton,2010,159,24.5
+Brighton,2011,169,16.0
+Brighton,2012,278,42.8
+Brighton,2013,262,37.8
+Brighton,2014,266,42.5
+Brighton,2015,308,49.0
+Brighton,2016,319,43.6
+Brighton,2017,260,38.5
+Brighton,2018,330,48.5
+Brighton,2019,289,41.9
+Brighton,2020,273,41.8
+Brighton,2021,375,50.4
+Brighton,2022,456,43.4
+Brighton,2023,381,41.2
+Brighton,2024,420,42.9
+Brighton,2025,415,39.8
+Brighton,2026,384,44.3
+Charlestown,NULL,18,38.9
+Charlestown,2006,1,100.0
+Charlestown,2007,78,50.0
+Charlestown,2008,100,24.0
+Charlestown,2009,101,16.8
+Charlestown,2010,141,49.6
+Charlestown,2011,147,44.2
+Charlestown,2012,138,50.0
+Charlestown,2013,114,50.9
+Charlestown,2014,137,51.1
+Charlestown,2015,181,53.0
+Charlestown,2016,152,36.8
+Charlestown,2017,132,36.4
+Charlestown,2018,179,40.8
+Charlestown,2019,157,40.1
+Charlestown,2020,108,34.3
+Charlestown,2021,173,37.6
+Charlestown,2022,159,23.3
+Charlestown,2023,191,23.6
+Charlestown,2024,143,32.2
+Charlestown,2025,183,23.5
+Charlestown,2026,181,47.5
+"Chestnut Hill",2007,6,16.7
+"Chestnut Hill",2008,6,0.0
+"Chestnut Hill",2009,4,0.0
+"Chestnut Hill",2010,5,40.0
+"Chestnut Hill",2011,10,30.0
+"Chestnut Hill",2012,9,44.4
+"Chestnut Hill",2013,7,28.6
+"Chestnut Hill",2014,4,50.0
+"Chestnut Hill",2015,8,50.0
+"Chestnut Hill",2016,8,25.0
+"Chestnut Hill",2017,7,28.6
+"Chestnut Hill",2018,7,28.6
+"Chestnut Hill",2019,7,42.9
+"Chestnut Hill",2020,6,33.3
+"Chestnut Hill",2021,6,33.3
+"Chestnut Hill",2022,13,46.2
+"Chestnut Hill",2023,6,33.3
+"Chestnut Hill",2024,14,64.3
+"Chestnut Hill",2025,12,41.7
+"Chestnut Hill",2026,6,50.0
+Chinatown,2010,2,0.0
+Chinatown,2011,3,33.3
+Dorchester,NULL,128,53.9
+Dorchester,2006,1,100.0
+Dorchester,2007,399,50.4
+Dorchester,2008,996,48.8
+Dorchester,2009,1172,44.4
+Dorchester,2010,783,51.3
+Dorchester,2011,846,51.7
+Dorchester,2012,942,36.6
+Dorchester,2013,902,43.1
+Dorchester,2014,856,49.9
+Dorchester,2015,956,52.2
+Dorchester,2016,954,54.9
+Dorchester,2017,874,49.9
+Dorchester,2018,1043,50.6
+Dorchester,2019,970,53.4
+Dorchester,2020,811,47.3
+Dorchester,2021,1267,52.2
+Dorchester,2022,1360,51.5
+Dorchester,2023,1266,51.4
+Dorchester,2024,1229,51.5
+Dorchester,2025,1352,51.8
+Dorchester,2026,1117,46.7
+"East Boston",NULL,87,9.2
+"East Boston",2007,214,40.2
+"East Boston",2008,414,39.1
+"East Boston",2009,590,50.5
+"East Boston",2010,589,48.2
+"East Boston",2011,676,47.8
+"East Boston",2012,612,41.2
+"East Boston",2013,531,39.2
+"East Boston",2014,559,44.4
+"East Boston",2015,571,44.5
+"East Boston",2016,597,40.9
+"East Boston",2017,520,40.4
+"East Boston",2018,501,29.7
+"East Boston",2019,480,29.0
+"East Boston",2020,471,35.2
+"East Boston",2021,615,32.5
+"East Boston",2022,594,31.6
+"East Boston",2023,562,28.3
+"East Boston",2024,634,36.0
+"East Boston",2025,730,33.0
+"East Boston",2026,665,41.4
+Fenway,2007,2,50.0
+Fenway,2008,1,100.0
+Fenway,2011,3,33.3
+Fenway,2012,8,25.0
+Fenway,2013,5,60.0
+Fenway,2014,4,50.0
+Fenway,2015,7,57.1
+Fenway,2016,3,0.0
+Fenway,2017,1,0.0
+Fenway,2018,3,33.3
+Fenway,2019,3,33.3
+"Financial District",NULL,2,50.0
+"Financial District",2008,5,40.0
+"Financial District",2009,2,50.0
+"Financial District",2010,2,50.0
+"Financial District",2011,7,57.1
+"Financial District",2012,10,40.0
+"Financial District",2013,11,27.3
+"Financial District",2014,9,33.3
+"Financial District",2015,4,0.0
+"Financial District",2016,5,0.0
+"Financial District",2017,1,0.0
+"Financial District",2018,8,0.0
+"Financial District",2019,4,0.0
+"Financial District",2020,4,0.0
+"Financial District",2021,5,0.0
+"Financial District",2022,7,14.3
+"Financial District",2023,9,11.1
+"Financial District",2024,9,22.2
+"Financial District",2025,7,28.6
+"Financial District",2026,7,28.6
+"Hyde Park",NULL,14,28.6
+"Hyde Park",2007,47,59.6
+"Hyde Park",2008,110,56.4
+"Hyde Park",2009,114,49.1
+"Hyde Park",2010,133,15.0
+"Hyde Park",2011,111,20.7
+"Hyde Park",2012,140,43.6
+"Hyde Park",2013,132,47.7
+"Hyde Park",2014,89,24.7
+"Hyde Park",2015,129,53.5
+"Hyde Park",2016,187,49.2
+"Hyde Park",2017,160,42.5
+"Hyde Park",2018,130,64.6
+"Hyde Park",2019,107,61.7
+"Hyde Park",2020,180,55.0
+"Hyde Park",2021,213,54.9
+"Hyde Park",2022,204,62.7
+"Hyde Park",2023,176,59.1
+"Hyde Park",2024,199,52.3
+"Hyde Park",2025,237,54.0
+"Hyde Park",2026,188,51.6
+"Jamaica Plain",NULL,36,27.8
+"Jamaica Plain",2007,144,37.5
+"Jamaica Plain",2008,229,50.2
+"Jamaica Plain",2009,199,41.2
+"Jamaica Plain",2010,225,41.8
+"Jamaica Plain",2011,226,45.6
+"Jamaica Plain",2012,340,57.4
+"Jamaica Plain",2013,355,56.6
+"Jamaica Plain",2014,238,48.3
+"Jamaica Plain",2015,265,51.3
+"Jamaica Plain",2016,342,52.3
+"Jamaica Plain",2017,279,50.2
+"Jamaica Plain",2018,268,51.9
+"Jamaica Plain",2019,294,52.4
+"Jamaica Plain",2020,227,63.0
+"Jamaica Plain",2021,362,58.8
+"Jamaica Plain",2022,416,49.0
+"Jamaica Plain",2023,336,50.6
+"Jamaica Plain",2024,410,52.4
+"Jamaica Plain",2025,415,55.7
+"Jamaica Plain",2026,250,43.6
+Mattapan,NULL,14,21.4
+Mattapan,2007,51,52.9
+Mattapan,2008,96,52.1
+Mattapan,2009,109,51.4
+Mattapan,2010,108,31.5
+Mattapan,2011,104,32.7
+Mattapan,2012,102,42.2
+Mattapan,2013,120,46.7
+Mattapan,2014,88,37.5
+Mattapan,2015,128,57.0
+Mattapan,2016,186,56.5
+Mattapan,2017,140,52.9
+Mattapan,2018,124,66.1
+Mattapan,2019,103,64.1
+Mattapan,2020,146,53.4
+Mattapan,2021,196,58.7
+Mattapan,2022,177,61.6
+Mattapan,2023,153,57.5
+Mattapan,2024,174,54.6
+Mattapan,2025,183,50.8
+Mattapan,2026,172,56.4
+"Mission Hill",2007,46,30.4
+"Mission Hill",2008,58,58.6
+"Mission Hill",2009,67,47.8
+"Mission Hill",2010,55,47.3
+"Mission Hill",2011,53,41.5
+"Mission Hill",2012,145,59.3
+"Mission Hill",2013,129,57.4
+"Mission Hill",2014,60,58.3
+"Mission Hill",2015,79,51.9
+"Mission Hill",2016,165,57.6
+"Mission Hill",2017,126,55.6
+"Mission Hill",2018,133,61.7
+"Mission Hill",2019,130,51.5
+"Mission Hill",2020,107,56.1
+"Mission Hill",2021,141,53.9
+"Mission Hill",2022,165,50.9
+"Mission Hill",2023,183,51.4
+"Mission Hill",2024,213,51.6
+"Mission Hill",2025,222,55.9
+"Mission Hill",2026,142,47.2
+Roslindale,NULL,26,26.9
+Roslindale,2006,1,0.0
+Roslindale,2007,94,45.7
+Roslindale,2008,131,48.1
+Roslindale,2009,123,43.9
+Roslindale,2010,183,35.0
+Roslindale,2011,192,42.7
+Roslindale,2012,170,55.9
+Roslindale,2013,194,56.7
+Roslindale,2014,200,44.0
+Roslindale,2015,220,53.6
+Roslindale,2016,285,50.2
+Roslindale,2017,209,43.1
+Roslindale,2018,200,57.0
+Roslindale,2019,184,54.9
+Roslindale,2020,238,54.2
+Roslindale,2021,334,53.3
+Roslindale,2022,232,50.9
+Roslindale,2023,215,50.7
+Roslindale,2024,294,53.7
+Roslindale,2025,288,47.2
+Roslindale,2026,220,49.1
+Roxbury,NULL,81,17.3
+Roxbury,2007,206,41.7
+Roxbury,2008,493,61.1
+Roxbury,2009,525,54.9
+Roxbury,2010,395,45.1
+Roxbury,2011,393,47.8
+Roxbury,2012,639,56.0
+Roxbury,2013,492,52.4
+Roxbury,2014,398,68.6
+Roxbury,2015,432,61.1
+Roxbury,2016,664,53.9
+Roxbury,2017,581,49.4
+Roxbury,2018,590,51.2
+Roxbury,2019,552,49.8
+Roxbury,2020,424,45.0
+Roxbury,2021,578,44.3
+Roxbury,2022,835,50.7
+Roxbury,2023,792,46.6
+Roxbury,2024,764,46.7
+Roxbury,2025,836,50.0
+Roxbury,2026,633,50.2
+"South Boston",NULL,11,36.4
+"South Boston",2006,4,50.0
+"South Boston",2007,163,65.6
+"South Boston",2008,274,48.5
+"South Boston",2009,268,42.2
+"South Boston",2010,157,50.3
+"South Boston",2011,199,41.2
+"South Boston",2012,243,39.5
+"South Boston",2013,207,36.7
+"South Boston",2014,244,46.7
+"South Boston",2015,282,46.8
+"South Boston",2016,360,57.8
+"South Boston",2017,218,52.8
+"South Boston",2018,195,46.2
+"South Boston",2019,177,46.9
+"South Boston",2020,177,49.7
+"South Boston",2021,302,54.0
+"South Boston",2022,370,58.1
+"South Boston",2023,303,53.8
+"South Boston",2024,373,43.7
+"South Boston",2025,436,42.2
+"South Boston",2026,385,41.8
+"South End",2012,2,0.0
+"South End",2013,1,0.0
+"South End",2014,1,0.0
+"South End",2015,1,0.0
+"South End",2016,1,0.0
+"South End",2017,1,0.0
+"South End",2018,1,0.0
+"West End",2010,3,33.3
+"West End",2011,1,0.0
+"West End",2012,2,50.0
+"West End",2013,1,100.0
+"West Roxbury",NULL,36,38.9
+"West Roxbury",2006,1,100.0
+"West Roxbury",2007,52,40.4
+"West Roxbury",2008,102,35.3
+"West Roxbury",2009,90,26.7
+"West Roxbury",2010,166,42.2
+"West Roxbury",2011,163,51.5
+"West Roxbury",2012,164,59.1
+"West Roxbury",2013,169,56.2
+"West Roxbury",2014,202,45.5
+"West Roxbury",2015,207,48.3
+"West Roxbury",2016,252,45.2
+"West Roxbury",2017,183,43.2
+"West Roxbury",2018,214,47.2
+"West Roxbury",2019,207,49.3
+"West Roxbury",2020,170,61.8
+"West Roxbury",2021,224,58.0
+"West Roxbury",2022,253,50.2
+"West Roxbury",2023,168,48.2
+"West Roxbury",2024,277,56.3
+"West Roxbury",2025,266,55.3
+"West Roxbury",2026,148,46.6

@@ -1,0 +1,21 @@
+violation_code,description,inspections_where_only_critical,fails,fail_pct
+590.003/3-501.14-P,"Cooling (P)",127,127,100.0
+03-3-501.16,"Hot Holding",733,733,100.0
+590.003/3-701.11-P,"Discarding or Reconditioning Unsafe Adulterated or Contaminated Food (P)",180,180,100.0
+41-7-101.11,"Toxic Items: Original Container",152,152,100.0
+M-8-103.12,"Conformance w/ Approved Procedures",253,253,100.0
+590.003/3-501.16-P1,"(A)(1) Time/Temperature Control for Safety Food Hot and Cold Holding (P)",663,663,100.0
+01-3-201.11,"Approved Source",169,169,100.0
+590.005/5-202.13-P,"Backflow Prevention Air Gap (P)",344,344,100.0
+590.005/5-203.14-P,"Backflow Prevention Device When Required (P)",177,177,100.0
+01-3-101/701.11,"Spoilage Unsafe Food",369,369,100.0
+27-5-103.11-.12,"Hot and Cold Water",372,372,100.0
+12-2-401.11-.12,"Good Hygienic Practices",198,198,100.0
+M-2-101.11,"Person in charge Assigned",109,109,100.0
+03-3-501.14,Cooling,165,165,100.0
+590.007/7-204.11-P,"Sanitizers Criteria-Chemicals (P)",143,143,100.0
+590.004/4-501.114-P,"Manual and Mechanical Warewashing Equipment Chemical Sanitization-Temperature pH Concentration and Hardness (P)",557,557,100.0
+590.003(C)/3-301.11-P,"Preventing Contamination from Hands (P)",103,103,100.0
+12-3--301.11,"Prevention of Contamination from Hands",157,157,100.0
+12-2-301.12-.15,"Adequate Handwashing/Where/When/How",133,133,100.0
+41-7-201/04.11,"Separation/Sanitizer Criteria",398,398,100.0
