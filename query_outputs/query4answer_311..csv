@@ -1,0 +1,24 @@
+neighborhood,closed_cases,avg_hours_to_close,on_time_pct
+"South Boston Waterfront",71,39.5,84.5
+Fenway,465,37.8,79.8
+Roslindale,422,18.3,87.0
+"Jamaica Plain",845,16.5,83.0
+"Hyde Park",342,15.9,85.7
+"Bay Village",178,15.8,82.0
+"West Roxbury",250,14.6,92.4
+Charlestown,340,14.4,86.5
+Chinatown,182,14.4,86.3
+Downtown,352,14.1,86.9
+Roxbury,1715,13.8,90.2
+"West End",60,13.8,83.3
+"North End",1697,13.0,92.0
+Mattapan,350,12.5,88.9
+"Back Bay",1470,12.5,91.6
+"South End",2845,11.7,92.3
+"Beacon Hill",1304,11.4,93.4
+Dorchester,2965,11.0,93.3
+"Mission Hill",433,10.3,91.0
+Brighton,1327,10.1,95.6
+"East Boston",1645,9.9,97.4
+Allston,966,9.5,96.0
+"South Boston",1685,8.6,96.2
