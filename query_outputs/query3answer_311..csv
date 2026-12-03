@@ -1,0 +1,8 @@
+department_name,closed_cases,avg_days_to_close,on_time_pct
+"Boston Public Health Commission (BPHC)",1374,0.1,100.0
+"Boston 311",1714,0.1,100.0
+"Boston Transportation Department (BTD)",3908,1.7,91.0
+"Animal Care & Control",7531,1.9,90.2
+"City of Boston Property Management",401,3.9,69.6
+"Public Works Department (PWD)",42626,5.6,84.5
+"Parks & Recreation",12190,11.3,61.6
