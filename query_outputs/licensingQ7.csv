@@ -1,0 +1,5 @@
+capacity_group,addresses,total_inspections,total_violations,violations_per_inspection,fail_pct
+"1) Under 50",880,37959,186230,4.91,48.9
+"2) 50-149",345,17873,87433,4.89,48.4
+"3) 150-299",163,8250,36229,4.39,46.1
+"4) 300+",120,9588,29616,3.09,37.4
