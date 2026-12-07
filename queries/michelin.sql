@@ -233,7 +233,6 @@ WITH nearby AS (
 ),
 cases AS (
     SELECT st.service_name,
-           sc.on_time,
            n.case_id IS NOT NULL AS near_michelin
     FROM service_cases sc
     JOIN service_types st ON st.service_type_id = sc.service_type_id
@@ -243,16 +242,15 @@ totals AS (
     SELECT SUM(near_michelin) AS near_total, COUNT(*) AS city_total FROM cases
 )
 SELECT c.service_name,
-       SUM(c.near_michelin)                                       AS near_michelin_cases,
-       ROUND(100 * SUM(c.near_michelin) / t.near_total, 2)        AS near_michelin_pct,
-       ROUND(100 * COUNT(*) / t.city_total, 2)                    AS citywide_pct,
-       ROUND(AVG(CASE WHEN c.near_michelin THEN c.on_time = 'ONTIME' END), 3) AS on_time_near,
-       ROUND(AVG(c.on_time = 'ONTIME'), 3)                        AS on_time_citywide
+       SUM(c.near_michelin)                                AS near_michelin_cases,
+       ROUND(100 * SUM(c.near_michelin) / t.near_total, 2) AS near_michelin_pct,
+       ROUND(100 * COUNT(*) / t.city_total, 2)             AS citywide_pct
 FROM cases c
 CROSS JOIN totals t
 GROUP BY c.service_name, t.near_total, t.city_total
 ORDER BY near_michelin_cases DESC
 LIMIT 15;
+
 
 show tables;
 select * from michelin_restaurants;
