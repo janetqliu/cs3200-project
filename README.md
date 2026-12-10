@@ -41,15 +41,15 @@ python cleaning/clean_michelin.py                 raw_data/michelin_my_maps.csv 
 python cleaning/clean_service.py                  raw_data/service_requests.csv             cleaned_data/311_service_requests.csv
 ```
 
-**4. Normalize.** This writes 25 CSVs plus `schema.sql` to `normalized/`. The script stops with an error if any primary key or foreign key check fails.
+**4. Normalize.** Run `cleaning/normalize_all.py` to writes 25 CSVs to `normalized/`. The script stops with an error if any primary key or foreign key check fails.
 
 ```bash
 python cleaning/normalize_all.py cleaned_data normalized
 ```
 
-**5. Load the database.** Run `normalized/schema.sql` to create the tables, then load the CSVs with the setup script in `queries/load.sql`. 
+**5. Load the database.** Run `queries/schema.sql` to create the tables, then load the CSVs with the setup script in `queries/load.sql`. (Make sure to change the project directory to your own) 
 
-**6. Analyze.** Run the analysis `.sql` files in `queries/`, then open the notebooks in `visualizations/` to recreate the charts.
+**6. Analyze.** Run the analysis `.sql` files in `queries/`, then use the code in `visualizations/code` to recreate the charts.
 
 ## 1. Original datasets
 
