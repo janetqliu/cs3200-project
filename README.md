@@ -18,6 +18,38 @@ cs3200-project
 ├── requirements.txt
 ├── README.md
 ```
+## Getting started
+
+**1. Set up the environment**
+
+```bash
+git clone <repo-url> && cd cs3200-project
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**2. Add the raw data.** Download the five files listed in [Original datasets](#1-original-datasets) and put them in `raw_data/` with the file names shown there.
+
+**3. Clean each dataset.** Run these from the repo root, and pass the output paths explicitly:
+
+```bash
+mkdir -p cleaned_data
+python cleaning/clean_violations.py               raw_data/food_violations.csv              cleaned_data/food_violations
+python cleaning/clean_food_licenses.py            raw_data/food_establishment_licenses.csv  cleaned_data/food_permits.csv
+python cleaning/clean_licensing_board_licenses.py raw_data/all_establishment_licenses.csv   cleaned_data/lb_licenses.csv
+python cleaning/clean_michelin.py                 raw_data/michelin_my_maps.csv             cleaned_data/michelin_restaurants.csv
+python cleaning/clean_service.py                  raw_data/service_requests.csv             cleaned_data/311_service_requests.csv
+```
+
+**4. Normalize.** This writes 25 CSVs plus `schema.sql` to `normalized/`. The script stops with an error if any primary key or foreign key check fails.
+
+```bash
+python cleaning/normalize_all.py cleaned_data normalized
+```
+
+**5. Load the database.** Run `normalized/schema.sql` to create the tables, then load the CSVs with the setup script in `queries/` (`<setup file>.sql`). Load tables in the order they appear in `schema.sql` so that every foreign key resolves.
+
+**6. Analyze.** Run the analysis `.sql` files in `queries/`, then open the notebooks in `visualizations/` to recreate the charts.
 
 ## 1. Original datasets
 
