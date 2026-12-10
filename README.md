@@ -47,7 +47,7 @@ python cleaning/clean_service.py                  raw_data/service_requests.csv 
 python cleaning/normalize_all.py cleaned_data normalized
 ```
 
-**5. Load the database.** Run `normalized/schema.sql` to create the tables, then load the CSVs with the setup script in `queries/` (`<setup file>.sql`). Load tables in the order they appear in `schema.sql` so that every foreign key resolves.
+**5. Load the database.** Run `normalized/schema.sql` to create the tables, then load the CSVs with the setup script in `queries/load.sql`. 
 
 **6. Analyze.** Run the analysis `.sql` files in `queries/`, then open the notebooks in `visualizations/` to recreate the charts.
 
