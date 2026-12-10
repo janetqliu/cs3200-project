@@ -109,9 +109,7 @@ group by yr, l.category_code
 order by yr, l.category_code;
 
 
--- Q4-setup. One row per streak of consecutive same-outcome inspections.
---   If you lack create VIEW rights, paste the body (from with seq ...)
---   in front of each Q4 query below and replace outcome_streaks with it.
+-- Q4-setup. One row per streak of consecutive same-outcome inspections
 create or replace view outcome_streaks as
 with seq as (
   select i.licenseno, i.inspected_at,

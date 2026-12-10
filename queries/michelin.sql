@@ -1,25 +1,8 @@
--- =====================================================================
--- Michelin research questions — MySQL 8.0+ (uses CTEs, window functions,
--- ST_Distance_Sphere)
---
--- ASSUMPTIONS TO VERIFY against your data before trusting the numbers:
---   * Date/time TEXT columns are ISO-formatted ('YYYY-MM-DD ...'), so
---     DATE()/DATEDIFF() parse them directly.
---   * result_labels.outcome uses 'Fail' for failed inspections.
-SELECT DISTINCT outcome FROM result_labels;
---   * inspection_violations.violation_status = 'Pass' means corrected.
-SELECT DISTINCT violation_status FROM inspection_violations;
---   * service_cases.on_time uses 'ONTIME' / 'OVERDUE'.
-SELECT DISTINCT on_time FROM service_cases;
--- =====================================================================
+-- Michelin research questions
 
 
--- ---------------------------------------------------------------------
--- SETUP 1: Link each Michelin restaurant to its ISD food license(s).
--- Match on the same address AND the same normalized name, so we don't pick up
--- other businesses that share a building. Dropping the name_key condition
--- raises recall but risks false matches (food halls, hotels, multi-tenant buildings).
--- ---------------------------------------------------------------------
+
+-- SETUP: Link each Michelin restaurant to its ISD food license(s)
 CREATE OR REPLACE VIEW michelin_isd_links AS
 SELECT mr.michelin_id,
        mr.name,
@@ -38,10 +21,9 @@ JOIN isd_licenses   il  ON il.location_id  = loc.location_id
 WHERE il.name_key = mr.name_key;
 
 
--- ---------------------------------------------------------------------
--- SETUP 2: One row per inspection, with its outcome, violation count,
--- and worst severity. Every question below reuses this view.
--- ---------------------------------------------------------------------
+
+-- SETUP: One row per inspection, with its outcome, violation count,
+-- and worst severity
 CREATE OR REPLACE VIEW inspection_summary AS
 SELECT i.inspection_id,
        i.licenseno,
@@ -58,12 +40,8 @@ LEFT JOIN severity_levels       sl ON sl.severity_level = vt.severity_level
 GROUP BY i.inspection_id, i.licenseno, i.inspected_at, rl.outcome;
 
 
--- ---------------------------------------------------------------------
--- CHECK FIRST: How many Michelin restaurants can be linked to the other
+-- How many Michelin restaurants can be linked to the other
 -- datasets, broken down by award?
--- Report this alongside the results; a low link rate limits every
--- question below.
--- ---------------------------------------------------------------------
 SELECT mr.award,
        COUNT(*) AS michelin_restaurants,
        SUM(EXISTS (SELECT 1 FROM michelin_isd_links l
@@ -80,14 +58,8 @@ GROUP BY mr.award
 ORDER BY michelin_restaurants DESC;
 
 
--- =====================================================================
--- Q1. Do Michelin-listed restaurants have cleaner inspection records than
+-- Do Michelin-listed restaurants have cleaner inspection records than
 --     other restaurants in the same ZIP code?
---     michelin_restaurants → addresses → isd_locations → isd_licenses
---       → inspections
--- Peers are restricted to the same license categories the Michelin places
--- hold, so we compare restaurants with restaurants, not with corner stores.
--- =====================================================================
 WITH m_lic AS (
     SELECT DISTINCT licenseno, zip_code FROM michelin_isd_links
 ),
@@ -121,14 +93,7 @@ GROUP BY g.zip_code, g.grp
 ORDER BY g.zip_code, g.grp;
 
 
--- =====================================================================
--- Q2. What do the most-cited violations at Michelin restaurants look like,
---     compared with citywide?
---     michelin_isd_links → inspections → inspection_violations
---       → violation_types → severity_levels
--- over_representation > 1 means the violation makes up a bigger share of
--- Michelin citations than of citywide citations.
--- =====================================================================
+-- What do the most-cited violations at Michelin restaurants look like compared with citywide?
 WITH m_viol AS (
     SELECT iv.violation_code, COUNT(*) AS n
     FROM inspection_violations iv
@@ -160,11 +125,8 @@ ORDER BY m.n DESC
 LIMIT 15;
 
 
--- =====================================================================
--- Q3. Does award tier (stars vs. Bib Gourmand vs. listed only) relate to
+-- Does award tier (stars vs. Bib Gourmand vs. listed only) relate to
 --      how often a restaurant fails and how severe its violations are?
---      michelin_awards → michelin_restaurants → … → inspection_summary
--- =====================================================================
 SELECT ma.award,
        ma.stars,
        ma.is_bib_gourmand,
@@ -180,12 +142,8 @@ GROUP BY ma.award, ma.stars, ma.is_bib_gourmand
 ORDER BY ma.stars DESC, ma.is_bib_gourmand DESC;
 
 
--- =====================================================================
--- Q4. When Michelin restaurants are cited, do they correct violations
+-- When Michelin restaurants are cited, do they correct violations
 --      faster than other restaurants, and does that differ by severity?
---      inspection_violations (violation_at → status_changed_at)
---        → violation_types → severity_levels
--- =====================================================================
 WITH m_cats AS (
     SELECT DISTINCT category_code FROM michelin_isd_links
 ),
@@ -215,13 +173,8 @@ GROUP BY is_michelin, severity_label, severity_rank
 ORDER BY severity_rank, grp;
 
 
--- =====================================================================
--- Q5. What kinds of 311 complaints cluster within 150 m of Michelin
---      restaurants, and are they closed on time as often as citywide?
---      michelin_restaurants (lat/long) ↔ case_locations (lat/long)
---        → service_cases → service_types
--- The BETWEEN box (~165 m) is a cheap prefilter before the exact distance.
--- =====================================================================
+-- What kinds of 311 complaints cluster within 150 m of Michelin
+--      restaurants?
 WITH nearby AS (
     SELECT DISTINCT cl.case_id
     FROM michelin_restaurants mr

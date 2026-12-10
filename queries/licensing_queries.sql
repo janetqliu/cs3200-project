@@ -1,13 +1,5 @@
--- ============================================================
 -- CS3200 Project: Boston Restaurant Records
 -- Section: Licensing & alcohol (Alexandra)
--- Pass/fail rule (matches the team's result mapping): only inspections whose
--- outcome is 'pass' or 'fail' are counted. Administrative, closure, and
--- error results are excluded.
--- Licensing Board data is linked to inspections through the address
--- (lb_licenses -> isd_locations -> isd_licenses -> inspections), so only
--- licenses that match an inspected location are included (about 81%).
--- ============================================================
 
 
 -- Q5: Do restaurants with alcohol licenses have different inspection outcomes
