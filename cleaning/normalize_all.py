@@ -65,6 +65,7 @@ import pandas as pd
 IN_DIR = sys.argv[1] if len(sys.argv) > 1 else "cleaned_data"
 FOOD_VIOLATIONS_DIR = "food_violations"  # subfolder of IN_DIR
 OUT_DIR = sys.argv[2] if len(sys.argv) > 2 else "normalized"
+QUERIES_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "queries")
 
 BOSTON_ZIPS = {
     "02132", "02116", "02163", "02135", "02134", "02114", "02133", "02122", "02205",
@@ -803,9 +804,11 @@ def write_outputs():
                 cols.append(f"    FOREIGN KEY ({col}) REFERENCES {ref}({ref_col})")
         ddl.append(f"CREATE TABLE {name} (\n" + ",\n".join(cols) + "\n);\n")
     ddl.append(VIEWS)
-    with open(os.path.join(OUT_DIR, "schema.sql"), "w") as f:
+    os.makedirs(QUERIES_DIR, exist_ok=True)
+    schema_path = os.path.join(QUERIES_DIR, "schema.sql")
+    with open(schema_path, "w") as f:
         f.write("\n".join(ddl))
-    print("  schema.sql")
+    print(f"  {os.path.relpath(schema_path)}")
 
 
 def main():
